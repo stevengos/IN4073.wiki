@@ -1,4 +1,4 @@
 Here you can find a list of handy linux commands.
 
-### lsinput
+**lsinput**
 Discovers all connected usb devices on the serial
