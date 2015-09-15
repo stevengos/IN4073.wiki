@@ -1,3 +1,6 @@
+**using termios.h for disabling the canonical mode**
+http://shtrom.ssji.net/skb/getc.html
+
 **CRC CCITT-16 checksum**
 http://stackoverflow.com/questions/10564491/function-to-calculate-a-crc16-checksum
 
