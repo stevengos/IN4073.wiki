@@ -9,3 +9,6 @@ http://www.tldp.org/HOWTO/text/Serial-Programming-HOWTO
 
 **Get char from keyboard without entering enter**
 http://stackoverflow.com/questions/1798511/how-to-avoid-press-enter-with-any-getchar
+
+**Hamming Bit-Mapping**
+https://docs.google.com/spreadsheets/d/1HeKslInQVuknIIs-TK0gYrv-gjFkEiBcClA1807iS5o/edit?usp=sharing
