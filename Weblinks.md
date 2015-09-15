@@ -1,3 +1,6 @@
+**CRC CCITT-16 checksum**
+http://stackoverflow.com/questions/10564491/function-to-calculate-a-crc16-checksum
+
 **Read multiple inputs (i.e. Keyboard and Joystick etc.)**
 http://www.tldp.org/HOWTO/text/Serial-Programming-HOWTO
 
