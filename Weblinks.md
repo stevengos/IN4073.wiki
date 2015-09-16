@@ -1,3 +1,6 @@
+**Q number format**
+https://en.wikipedia.org/wiki/Q_(number_format)
+
 **using termios.h for disabling the canonical mode**
 http://shtrom.ssji.net/skb/getc.html
 
