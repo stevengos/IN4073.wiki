@@ -15,3 +15,6 @@ http://stackoverflow.com/questions/1798511/how-to-avoid-press-enter-with-any-get
 
 **Hamming Bit-Mapping**
 https://docs.google.com/spreadsheets/d/1HeKslInQVuknIIs-TK0gYrv-gjFkEiBcClA1807iS5o/edit?usp=sharing
+
+**QR Dynamics and Parameter Tuning**
+https://www.dropbox.com/s/fplc2qknwg0aiz8/QR%20Dynamics.pdf?dl=0
